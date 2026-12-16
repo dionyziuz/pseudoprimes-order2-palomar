@@ -1,5 +1,7 @@
 # Reciprocal Orders of $2$, Base-$2$ Pseudoprimes, and Carmichael Numbers: Transfer Laws, Relativization Barriers, and Conditional Closure
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-16-000039.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000039)
+
 Machine-checked Lean 4 (`v4.35.0-rc2`) and Mathlib formalization packaged for the [Palomar Registry](https://palomar-registry.org), accompanying the joint manuscript *"Reciprocal Orders of $2$, Base-$2$ Pseudoprimes, and Carmichael Numbers: Transfer Laws, Relativization Barriers, and Conditional Closure"* by **Joris Perrenet & Edwin Jongsma** (`marvin@dionyziuz.com`).
 
 ## Mathematical Scope, Provenance, and Honest Limitations
